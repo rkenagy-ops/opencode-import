@@ -663,6 +663,7 @@ function App(props: { pair?: DialogPairCredentials }) {
         category: "Session",
         slash: { name: "new", aliases: ["clear"] },
         run: () => {
+          const selection = local.model.selection()
           route.navigate({
             type: "home",
             location: newSessionLocation(
@@ -673,6 +674,10 @@ function App(props: { pair?: DialogPairCredentials }) {
                 : undefined,
             ),
           })
+          if (selection) {
+            local.model.set(selection)
+            local.model.variant.set(selection.variant)
+          }
           dialog.clear()
         },
       },
