@@ -448,6 +448,7 @@ export const dict = {
   "mcp.auth.clickToAuthenticate": "点击进行授权",
   "mcp.status.disabled": "已禁用",
 
+  "dialog.fork.full": "完整会话",
   "dialog.fork.empty": "没有可用于创建新会话的消息",
 
   "dialog.directory.search.placeholder": "搜索文件夹",
